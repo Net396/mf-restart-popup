@@ -1,4 +1,7 @@
-"""Entry: the honest restart-required popup, in one line."""
+"""Entry: the honest restart-required popup, in one line.
+
+Revision: made the popup confess the unsaved-tab cost up front.
+"""
 import os
 
 TEXT = (
